@@ -1,0 +1,1 @@
+Software Engineering (SE) is the systematic, disciplined approach to designing, developing, testing, deploying, and maintaining software systems. It focuses on producing high-quality, reliable, and maintainable software while managing complexity, reducing risks, and ensuring delivery on time and within budget.
